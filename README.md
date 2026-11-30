@@ -78,9 +78,3 @@ updated the README to match the files (`-Wall -Wextra`: 12 warnings → 0).
 - Not tested on real hardware. It was checked with a simulation (fake EVE) on a PC and compiled with
   `avr-g++` (Leonardo) and `g++`. Please check the appearance and sound once on the real device.
 - The touch calibration is not stored (`platform_calib_*` in `arduino-gym-interval-timer.ino`).
-
-## License
-
-The original code is by Bridgetek Pte. Ltd. and is licensed under the terms in the file headers and in
-[`LICENSE`](LICENSE) (MIT). The changes in this repository are "Adapted Software" in the sense of those
-terms; Bridgetek has no liability for them.
